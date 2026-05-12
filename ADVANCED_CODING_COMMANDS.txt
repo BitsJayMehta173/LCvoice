@@ -1,0 +1,53 @@
+# Advanced Coding Commands List
+
+Command: declare hash map from int to int
+Code:    unordered_map<int, int> lookup;
+
+Command: iterate through nums
+Code:    for (int i = 0; i < nums.size(); ++i) {
+
+Command: initialize integer i
+Code:    for (int i = size(nums) - 1; i >= 2; --i) {
+
+Command: if key exists in lookup
+Code:    if (lookup.count(target - nums[i])) {
+
+Command: return braced list
+Code:    return {};
+
+Command: initialize integer left
+Code:    int left = 0, right = i - 1;
+
+Command: while left < right
+Code:    while (left < right) {
+
+Command: push back to result
+Code:    result.push_back({nums[left], nums[right], nums[i]});
+
+Command: while left < right && nums[left] == nums[left - 1]
+Code:    while (left < right && nums[left] == nums[left - 1]) {
+
+Command: while left < right && nums[right] == nums[right + 1]
+Code:    while (left < right && nums[right] == nums[right + 1]) {
+
+Command: return result
+Code:    return result;
+
+Command: while l1 || l2 || carry
+Code:    while (l1 || l2 || carry) {
+
+Command: new instance of ListNode(val % 10) as next
+Code:    curr->next = new ListNode(val % 10);
+
+Command: initialize integer result
+Code:    int result = 0;
+
+Command: while x
+Code:    while (x) {
+
+Command: return 0
+Code:    return 0;
+
+Command: increment result by x % 10
+Code:    result += x % 10;
+

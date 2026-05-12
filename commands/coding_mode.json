@@ -1,0 +1,35 @@
+{
+    "mode": "coding",
+    "commands": [
+        "create for loop zero to n",
+        "create for loop over vector",
+        "declare integer",
+        "declare vector of integers",
+        "declare unordered map",
+        "if key exists in map",
+        "return braced list",
+        "else if",
+        "return true",
+        "return false",
+        "return empty result",
+        "push back value",
+        "sort the vector",
+        "while loop",
+        "increment index",
+        "define base case",
+        "binary search",
+        "priority queue"
+    ],
+    "transitions": {
+        "declare unordered map": ["if key exists in map", "create for loop over vector"],
+        "create for loop zero to n": ["if key exists in map", "return braced list"]
+    },
+    "snippets": {
+        "create for loop zero to n": "for (int i = 0; i < n; ++i) {\n    \n}",
+        "declare vector of integers": "vector<int> nums;",
+        "declare unordered map": "unordered_map<int, int> lookup;",
+        "if key exists in map": "if (lookup.count()) {\n    \n}",
+        "return braced list": "return { , };",
+        "return empty result": "return {};"
+    }
+}

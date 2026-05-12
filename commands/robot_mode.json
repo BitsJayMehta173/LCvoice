@@ -1,0 +1,16 @@
+{
+    "mode": "robot",
+    "commands": [
+        "move forward",
+        "move back",
+        "turn left",
+        "turn right",
+        "rotate",
+        "stop"
+    ],
+    "transitions": {
+        "move forward": ["stop", "turn left", "turn right"],
+        "turn left": ["move forward", "stop"],
+        "turn right": ["move forward", "stop"]
+    }
+}

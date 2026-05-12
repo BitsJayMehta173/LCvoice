@@ -1,0 +1,15 @@
+{
+    "mode": "media",
+    "commands": [
+        "play music",
+        "pause music",
+        "next song",
+        "previous song",
+        "volume up",
+        "volume down"
+    ],
+    "transitions": {
+        "play music": ["pause music", "next song", "volume up"],
+        "pause music": ["play music"]
+    }
+}

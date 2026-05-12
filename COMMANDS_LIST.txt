@@ -1,0 +1,37 @@
+# Cognitive Reflex Audio Engine - Available Commands
+
+## 1. Reflex Commands (High Priority / Global)
+These commands are always active and have the lowest latency (<100ms).
+- stop
+- emergency
+- alert
+- cancel
+- help
+
+## 2. Robot Navigation Mode
+- move forward
+- move back
+- turn left
+- turn right
+- rotate
+- stop
+
+## 3. Smart Home Mode
+- lights on
+- lights off
+- open curtain
+- close curtain
+- fan on
+- fan off
+
+## 4. Media Control Mode
+- play music
+- pause music
+- next song
+- previous song
+- volume up
+- volume down
+
+## Dynamic Contexts
+The engine dynamically narrows its focus based on the active mode.
+- To switch modes, the system currently defaults to "general" (all commands) and narrows focus once a mode-specific command is recognized or predicted.

@@ -1,0 +1,41 @@
+{
+    "mode": "advanced",
+    "commands": [
+        "declare hash map from int to int",
+        "iterate through nums",
+        "initialize integer i",
+        "if key exists in lookup",
+        "return braced list",
+        "initialize integer left",
+        "while left < right",
+        "push back to result",
+        "while left < right && nums[left] == nums[left - 1]",
+        "while left < right && nums[right] == nums[right + 1]",
+        "return result",
+        "while l1 || l2 || carry",
+        "new instance of ListNode(val % 10) as next",
+        "initialize integer result",
+        "while x",
+        "return 0",
+        "increment result by x % 10"
+    ],
+    "snippets": {
+        "declare hash map from int to int": "unordered_map<int, int> lookup;",
+        "iterate through nums": "for (int i = 0; i < nums.size(); ++i) {",
+        "initialize integer i": "for (int i = size(nums) - 1; i >= 2; --i) {",
+        "if key exists in lookup": "if (lookup.count(target - nums[i])) {",
+        "return braced list": "return {};",
+        "initialize integer left": "int left = 0, right = i - 1;",
+        "while left < right": "while (left < right) {",
+        "push back to result": "result.push_back({nums[left], nums[right], nums[i]});",
+        "while left < right && nums[left] == nums[left - 1]": "while (left < right && nums[left] == nums[left - 1]) {",
+        "while left < right && nums[right] == nums[right + 1]": "while (left < right && nums[right] == nums[right + 1]) {",
+        "return result": "return result;",
+        "while l1 || l2 || carry": "while (l1 || l2 || carry) {",
+        "new instance of ListNode(val % 10) as next": "curr->next = new ListNode(val % 10);",
+        "initialize integer result": "int result = 0;",
+        "while x": "while (x) {",
+        "return 0": "return 0;",
+        "increment result by x % 10": "result += x % 10;"
+    }
+}

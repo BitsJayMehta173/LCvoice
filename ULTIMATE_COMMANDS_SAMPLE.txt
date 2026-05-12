@@ -1,0 +1,103 @@
+# Ultimate Coding Commands (Total: 1718)
+
+Here are a few examples of the thousands of generated combinations:
+- add array
+- add array called nums
+- add array int vector
+- add array named nums
+- add array of integers
+- add array of ints
+- add check
+- add check bracketed
+- add check here
+- add check if true
+- add check logic
+- add check now
+- add condition
+- add condition bracketed
+- add condition here
+- add condition if true
+- add condition logic
+- add condition now
+- add conditional
+- add conditional bracketed
+- add conditional here
+- add conditional if true
+- add conditional logic
+- add conditional now
+- add container
+- add container called nums
+- add container int vector
+- add container named nums
+- add container of integers
+- add container of ints
+- add dynamic array
+- add dynamic array called nums
+- add dynamic array int vector
+- add dynamic array named nums
+- add dynamic array of integers
+- add dynamic array of ints
+- add element
+- add element at the end
+- add element back
+- add element into the back
+- add element now
+- add for block
+- add for block from zero to n
+- add for block limit n
+- add for block running n times
+- add for block to n
+- add for block up to n
+- add for block zero to n
+- add for loop
+- add for loop from zero to n
+- add for loop limit n
+- add for loop running n times
+- add for loop to n
+- add for loop up to n
+- add for loop zero to n
+- add if block
+- add if block bracketed
+- add if block here
+- add if block if true
+- add if block logic
+- add if block now
+- add if statement
+- add if statement bracketed
+- add if statement here
+- add if statement if true
+- add if statement logic
+- add if statement now
+- add into the back
+- add item
+- add item at the end
+- add item back
+- add item into the back
+- add item now
+- add iteration
+- add iteration from zero to n
+- add iteration limit n
+- add iteration running n times
+- add iteration to n
+- add iteration up to n
+- add iteration zero to n
+- add list
+- add list called nums
+- add list int vector
+- add list named nums
+- add list of integers
+- add list of ints
+- add logic
+- add loop
+- add loop from zero to n
+- add loop limit n
+- add loop running n times
+- add loop to n
+- add loop up to n
+- add loop zero to n
+- add looping structure
+- add looping structure from zero to n
+- add looping structure limit n
+- add looping structure running n times
+- add looping structure to n
+- add looping structure up to n

@@ -1,0 +1,7 @@
+numpy
+sounddevice
+webrtcvad-wheels
+vosk
+rich
+pyaudio
+scipy

@@ -1,0 +1,15 @@
+{
+    "mode": "smart_home",
+    "commands": [
+        "lights on",
+        "lights off",
+        "open curtain",
+        "close curtain",
+        "fan on",
+        "fan off"
+    ],
+    "transitions": {
+        "lights on": ["lights off", "fan on"],
+        "fan on": ["fan off"]
+    }
+}
