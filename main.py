@@ -15,6 +15,7 @@ from core.reflex_engine import ReflexEngine
 from core.streaming_decoder import StreamingDecoder
 from core.context_predictor import ContextPredictor
 from core.speculative_executor import SpeculativeExecutor
+from core.filler_remover import FillerRemover
 
 console = Console()
 
@@ -25,6 +26,7 @@ class CognitiveReflexEngine:
         self.decoder = StreamingDecoder(model_path)
         self.predictor = ContextPredictor()
         self.executor = SpeculativeExecutor()
+        self.remover = FillerRemover()
         
         self.current_partial = ""
         self.last_final = ""
@@ -98,22 +100,20 @@ class CognitiveReflexEngine:
                 is_final, text = self.decoder.process_chunk(chunk)
                 
                 if text:
+                    # Clean text using FillerRemover
+                    clean_text = self.remover.clean(text)
+                    
                     if is_final:
                         self.current_partial = ""
                         self.confidence = 100
-                        await self.executor.commit(text, lambda: self.dummy_exec(text))
-                        
-                        # Context prediction for next time
-                        next_cmds = self.predictor.predict_next(text)
-                        # Could dynamically narrow grammar here...
+                        await self.executor.commit(clean_text, lambda: self.dummy_exec(clean_text))
                     else:
-                        self.current_partial = text
-                        # Heuristic confidence based on word length and matches
-                        self.confidence = min(len(text) * 15, 95)
+                        self.current_partial = clean_text
+                        self.confidence = min(len(clean_text) * 15, 95)
                         
                         if self.confidence > 70:
-                            await self.executor.speculate(text, lambda: self.dummy_prep(text))
-                            self.active_speculation = text
+                            await self.executor.speculate(clean_text, lambda: self.dummy_prep(clean_text))
+                            self.active_speculation = clean_text
                 
                 live.update(self.get_dashboard())
 
